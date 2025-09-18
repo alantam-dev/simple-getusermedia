@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <video autoplay playsinline></video>
+    <script>
+      navigator.mediaDevices.getUserMedia({ video: true })
+        .then(s => document.querySelector('video').srcObject = s)
+        .catch(e => console.log(e));
+    </script>
+  </body>
+</html>
